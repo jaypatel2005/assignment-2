@@ -1,0 +1,18 @@
+Lecture 1 - Linux Shell Basics
+
+The shell is a command interpreter between the user and the operating system.
+
+Important commands:
+pwd - display the current working directory
+ls - list files and directories
+cd - change directory
+mkdir - create a directory
+touch - create an empty file
+cat - display file contents
+cp - copy files
+mv - move or rename files
+rm - remove files
+find - search for files
+grep - search for text in files
+sed - edit text using a stream editor
+awk - process structured text and data

@@ -1,0 +1,16 @@
+Lecture 1 Shell Commands
+
+pwd
+ls -l
+cd
+mkdir
+touch
+cat
+less
+cp
+mv
+rm
+find
+grep
+sed
+awk
